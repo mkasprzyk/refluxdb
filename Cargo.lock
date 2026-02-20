@@ -383,7 +383,7 @@ dependencies = [
 [[package]]
 name = "arrow_util"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "ahash",
  "arrow",
@@ -397,7 +397,7 @@ dependencies = [
  "regex",
  "snafu",
  "uuid",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -500,18 +500,18 @@ checksum = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
 [[package]]
 name = "authz"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "backoff",
  "base64 0.22.1",
  "generated_types",
  "http 0.2.12",
- "iox_time",
- "metric",
- "observability_deps",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "snafu",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -568,13 +568,13 @@ dependencies = [
 [[package]]
 name = "backoff"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "rand 0.9.1",
  "snafu",
  "tokio",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -947,14 +947,14 @@ checksum = "f46ad14479a25103f283c0f10005961cf086d8dc42205bb44c46ac563475dca6"
 [[package]]
 name = "client_util"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "http 0.2.12",
  "reqwest 0.11.27",
  "thiserror 2.0.12",
  "tonic 0.11.0",
  "tower 0.5.2",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -1319,7 +1319,7 @@ dependencies = [
 [[package]]
 name = "data_types"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow-buffer",
@@ -1328,9 +1328,9 @@ dependencies = [
  "croaring",
  "generated_types",
  "influxdb-line-protocol",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "murmur3",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "ordered-float 5.0.0",
  "percent-encoding",
  "prost 0.12.6",
@@ -1342,7 +1342,7 @@ dependencies = [
  "sqlx",
  "thiserror 2.0.12",
  "uuid",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -1751,19 +1751,19 @@ dependencies = [
 [[package]]
 name = "datafusion_util"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "datafusion",
  "futures",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "pin-project",
  "schema",
  "tokio",
  "tokio-stream",
  "url",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -1915,9 +1915,9 @@ dependencies = [
 [[package]]
 name = "error_reporting"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -1945,17 +1945,17 @@ dependencies = [
 [[package]]
 name = "executor"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "futures",
- "metric",
- "observability_deps",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "snafu",
  "tokio",
  "tokio_metrics_bridge",
  "tokio_watchdog",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -1993,7 +1993,7 @@ dependencies = [
 [[package]]
 name = "flightsql"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow-flight",
@@ -2004,10 +2004,10 @@ dependencies = [
  "generated_types",
  "iox_query",
  "iox_query_params",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "prost 0.12.6",
  "snafu",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -2151,9 +2151,9 @@ dependencies = [
 [[package]]
 name = "generated_types"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "pbjson",
  "pbjson-build",
  "pbjson-types",
@@ -2164,7 +2164,7 @@ dependencies = [
  "tonic 0.11.0",
  "tonic-build",
  "uuid",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -2753,7 +2753,7 @@ checksum = "f4c7245a08504955605670dbf141fceab975f15ca21570696aebe9d2e71576bd"
 [[package]]
 name = "influxdb-line-protocol"
 version = "1.0.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "bytes",
  "log",
@@ -2801,14 +2801,14 @@ dependencies = [
  "influxdb_iox_client",
  "insta",
  "iox_query",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "itertools 0.13.0",
  "libc",
- "metric",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "num_cpus",
  "object_store",
  "object_store_metrics",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "owo-colors",
  "panic_logging",
  "parking_lot",
@@ -2835,7 +2835,7 @@ dependencies = [
  "tokio_metrics_bridge",
  "tonic 0.11.0",
  "tower 0.4.13",
- "trace",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "trace_exporters",
  "trace_http",
  "trogging",
@@ -2851,8 +2851,8 @@ dependencies = [
  "authz",
  "hashbrown 0.15.3",
  "influxdb3_id",
- "iox_time",
- "observability_deps",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "serde",
  "sha2",
  "test-log",
@@ -2882,10 +2882,10 @@ dependencies = [
  "influxdb3_wal",
  "influxdb3_write",
  "insta",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "pretty_assertions",
  "schema",
@@ -2924,10 +2924,10 @@ dependencies = [
  "influxdb3_test_helpers",
  "influxdb3_wal",
  "insta",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "pretty_assertions",
  "rand 0.8.5",
@@ -2956,18 +2956,18 @@ dependencies = [
  "http 1.3.1",
  "humantime",
  "iox_query",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "itertools 0.13.0",
  "libc",
- "metric",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "non-empty-string",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "paste",
  "serde",
  "serde_json",
  "snafu",
- "sysinfo 0.30.13",
+ "sysinfo 0.35.2",
  "tempfile",
  "test-log",
  "test_helpers",
@@ -3018,7 +3018,7 @@ dependencies = [
  "iox_query",
  "iox_query_params",
  "thiserror 1.0.69",
- "trace",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "trace_http",
  "tracker",
 ]
@@ -3038,14 +3038,14 @@ dependencies = [
  "influxdb3_client",
  "influxdb3_process",
  "influxdb3_types",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "rand 0.8.5",
  "reqwest 0.11.27",
  "secrecy",
  "serde",
  "serde_json",
- "sysinfo 0.30.13",
+ "sysinfo 0.35.2",
  "thiserror 1.0.69",
  "tokio",
  "trogging",
@@ -3057,7 +3057,7 @@ name = "influxdb3_process"
 version = "3.3.0-nightly"
 dependencies = [
  "cargo_metadata",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "uuid",
 ]
 
@@ -3088,10 +3088,10 @@ dependencies = [
  "influxdb3_write",
  "iox_http_util",
  "iox_query",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "parquet_file",
  "pyo3",
@@ -3121,9 +3121,9 @@ dependencies = [
  "influxdb3_sys_events",
  "influxdb3_wal",
  "iox_query_params",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "lazy_static",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "pyo3",
  "thiserror 1.0.69",
@@ -3184,12 +3184,12 @@ dependencies = [
  "iox_query_influxql_rewrite",
  "iox_query_params",
  "iox_system_tables",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "metric_exporters",
  "mime",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "parquet",
  "parquet_file",
@@ -3214,7 +3214,7 @@ dependencies = [
  "tokio-util",
  "tonic 0.11.0",
  "tower 0.4.13",
- "trace",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "trace_exporters",
  "trace_http",
  "tracker",
@@ -3230,8 +3230,8 @@ version = "3.3.0-nightly"
 dependencies = [
  "futures",
  "futures-util",
- "iox_time",
- "observability_deps",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "test-log",
  "thiserror 1.0.69",
@@ -3251,8 +3251,8 @@ dependencies = [
  "dashmap",
  "datafusion",
  "iox_system_tables",
- "iox_time",
- "observability_deps",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "proptest",
  "rand 0.8.5",
  "test-log",
@@ -3267,13 +3267,13 @@ dependencies = [
  "mockall",
  "mockito",
  "num",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "proptest",
  "reqwest 0.11.27",
  "serde",
  "serde_json",
- "sysinfo 0.30.13",
+ "sysinfo 0.35.2",
  "test-log",
  "thiserror 1.0.69",
  "tokio",
@@ -3331,9 +3331,9 @@ dependencies = [
  "influxdb-line-protocol",
  "influxdb3_id",
  "influxdb3_shutdown",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "schema",
  "serde",
@@ -3382,10 +3382,10 @@ dependencies = [
  "insta",
  "iox_http",
  "iox_query",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "parquet",
  "parquet_file",
@@ -3401,7 +3401,7 @@ dependencies = [
  "test_helpers",
  "thiserror 1.0.69",
  "tokio",
- "trace",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "url",
  "uuid",
 ]
@@ -3409,7 +3409,7 @@ dependencies = [
 [[package]]
 name = "influxdb_influxql_parser"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "chrono",
  "chrono-tz",
@@ -3418,13 +3418,13 @@ dependencies = [
  "num-integer",
  "num-traits",
  "thiserror 2.0.12",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "influxdb_iox_client"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow-flight",
@@ -3471,7 +3471,7 @@ checksum = "8bb03732005da905c88227371639bf1ad885cc712789c011c31c5fb3ab3ccf02"
 [[package]]
 name = "iox_http"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "authz",
@@ -3482,24 +3482,24 @@ dependencies = [
  "serde",
  "serde_urlencoded",
  "thiserror 2.0.12",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "iox_http_util"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "futures",
  "http 0.2.12",
  "hyper 0.14.32",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "iox_query"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow_util",
@@ -3514,14 +3514,14 @@ dependencies = [
  "hashbrown 0.14.5",
  "indexmap 2.9.0",
  "iox_query_params",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "itertools 0.13.0",
  "jemalloc_stats",
  "meta_data_cache",
- "metric",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
  "object_store_size_hinting",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "parquet_file",
  "query_functions",
@@ -3529,16 +3529,16 @@ dependencies = [
  "snafu",
  "tokio",
  "tokio-stream",
- "trace",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "tracker",
  "uuid",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "iox_query_influxql"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "assert_matches",
@@ -3550,14 +3550,14 @@ dependencies = [
  "iox_query",
  "iox_query_params",
  "itertools 0.13.0",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "predicate",
  "query_functions",
  "regex",
  "schema",
  "serde_json",
  "thiserror 2.0.12",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -3571,39 +3571,49 @@ dependencies = [
 [[package]]
 name = "iox_query_params"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "datafusion",
  "generated_types",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "serde",
  "serde_json",
  "thiserror 2.0.12",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "iox_system_tables"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "async-trait",
  "datafusion",
  "futures",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "iox_time"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
 dependencies = [
  "chrono",
  "parking_lot",
  "tokio",
- "workspace-hack",
+ "workspace-hack 0.1.0",
+]
+
+[[package]]
+name = "iox_time"
+version = "0.1.0"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
+dependencies = [
+ "chrono",
+ "parking_lot",
+ "tokio",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -3684,12 +3694,12 @@ checksum = "4a5f13b858c8d314ee3e8f639011f7ccefe71f97f96e50151fb991f267928e2c"
 [[package]]
 name = "jemalloc_stats"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "snafu",
  "tikv-jemalloc-ctl",
  "tokio",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -3840,13 +3850,13 @@ checksum = "13dc2df351e3202783a1fe0d44375f7295ffb4049267b0f3018346dc122a1d94"
 [[package]]
 name = "logfmt"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "humantime",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "tracing-subscriber",
  "unicode-segmentation",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -3918,38 +3928,46 @@ dependencies = [
 [[package]]
 name = "meta_data_cache"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "data_types",
  "datafusion",
  "datafusion_util",
  "futures",
- "metric",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store_mem_cache",
- "observability_deps",
- "workspace-hack",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "metric"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
 dependencies = [
  "parking_lot",
- "workspace-hack",
+ "workspace-hack 0.1.0",
+]
+
+[[package]]
+name = "metric"
+version = "0.1.0"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
+dependencies = [
+ "parking_lot",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "metric_exporters"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "metric",
- "observability_deps",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "prometheus",
  "reqwest 0.11.27",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -4201,18 +4219,18 @@ dependencies = [
 
 [[package]]
 name = "objc2-core-foundation"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1c10c2894a6fed806ade6027bcd50662746363a9589d3ec9d9bef30a4e4bc166"
+checksum = "2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536"
 dependencies = [
  "bitflags 2.9.1",
 ]
 
 [[package]]
 name = "objc2-io-kit"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "71c1c64d6120e51cd86033f67176b1cb66780c2efe34dec55176f77befd93c0a"
+checksum = "33fafba39597d6dc1fb709123dfa8289d39406734be322956a69f0931c73bb15"
 dependencies = [
  "libc",
  "objc2-core-foundation",
@@ -4261,7 +4279,7 @@ dependencies = [
 [[package]]
 name = "object_store_mem_cache"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "bytes",
@@ -4269,69 +4287,77 @@ dependencies = [
  "data_types",
  "futures",
  "indexmap 2.9.0",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
  "object_store_metrics",
  "object_store_mock",
  "object_store_size_hinting",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "tokio",
  "tracker",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "object_store_metrics"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "bloom2",
  "bytes",
  "futures",
- "iox_time",
- "metric",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "pin-project",
  "tokio",
  "tracker",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "object_store_mock"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "bytes",
  "futures",
  "object_store",
  "tokio",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "object_store_size_hinting"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "bytes",
  "futures",
  "object_store",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "observability_deps"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
 dependencies = [
  "tracing",
- "workspace-hack",
+ "workspace-hack 0.1.0",
+]
+
+[[package]]
+name = "observability_deps"
+version = "0.1.0"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
+dependencies = [
+ "tracing",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -4391,11 +4417,11 @@ checksum = "26995317201fa17f3656c36716aed4a7c81743a9634ac4c99c0eeda495db0cec"
 [[package]]
 name = "panic_logging"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "metric",
- "observability_deps",
- "workspace-hack",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -4465,7 +4491,7 @@ dependencies = [
 [[package]]
 name = "parquet_file"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow_util",
@@ -4477,9 +4503,9 @@ dependencies = [
  "futures",
  "generated_types",
  "hex",
- "iox_time",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "object_store",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parquet",
  "pbjson-types",
  "prost 0.12.6",
@@ -4489,7 +4515,7 @@ dependencies = [
  "thrift",
  "tokio",
  "uuid",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "zstd",
 ]
 
@@ -4783,7 +4809,7 @@ dependencies = [
 [[package]]
 name = "predicate"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "async-trait",
@@ -4792,10 +4818,10 @@ dependencies = [
  "datafusion_util",
  "futures",
  "itertools 0.13.0",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "query_functions",
  "schema",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -5056,7 +5082,7 @@ dependencies = [
 [[package]]
 name = "query_functions"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "chrono",
@@ -5065,7 +5091,7 @@ dependencies = [
  "regex-syntax 0.8.5",
  "schema",
  "snafu",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -5649,14 +5675,14 @@ dependencies = [
 [[package]]
 name = "schema"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "hashbrown 0.14.5",
  "indexmap 2.9.0",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "snafu",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -5812,7 +5838,7 @@ dependencies = [
 [[package]]
 name = "service_common"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow-flight",
@@ -5820,13 +5846,13 @@ dependencies = [
  "executor",
  "object_store",
  "tonic 0.11.0",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "service_grpc_flight"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "arrow",
  "arrow-flight",
@@ -5841,7 +5867,7 @@ dependencies = [
  "iox_query",
  "iox_query_influxql",
  "iox_query_params",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "prost 0.12.6",
  "serde",
  "serde_json",
@@ -5849,9 +5875,9 @@ dependencies = [
  "snafu",
  "tokio",
  "tower_trailer",
- "trace",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "trace_http",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -6341,16 +6367,16 @@ dependencies = [
 
 [[package]]
 name = "sysinfo"
-version = "0.35.1"
+version = "0.35.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "79251336d17c72d9762b8b54be4befe38d2db56fbbc0241396d70f173c39d47a"
+checksum = "3c3ffa3e4ff2b324a57f7aeb3c349656c7b127c3c189520251a648102a92496e"
 dependencies = [
  "libc",
  "memchr",
  "ntapi",
  "objc2-core-foundation",
  "objc2-io-kit",
- "windows 0.61.1",
+ "windows 0.61.3",
 ]
 
 [[package]]
@@ -6424,11 +6450,11 @@ dependencies = [
 [[package]]
 name = "test_helpers"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "dotenvy",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "ordered-float 5.0.0",
  "parking_lot",
  "prometheus-parse",
@@ -6439,7 +6465,7 @@ dependencies = [
  "tokio",
  "tracing-log",
  "tracing-subscriber",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -6720,23 +6746,23 @@ dependencies = [
 [[package]]
 name = "tokio_metrics_bridge"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "metric",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "tokio",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "tokio_watchdog"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
- "metric",
- "observability_deps",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "tokio",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -6892,7 +6918,7 @@ checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
 [[package]]
 name = "tower_trailer"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "futures",
  "http 0.2.12",
@@ -6900,43 +6926,54 @@ dependencies = [
  "parking_lot",
  "pin-project",
  "tower 0.5.2",
- "workspace-hack",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "trace"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
 dependencies = [
  "chrono",
- "observability_deps",
+ "observability_deps 0.1.0",
  "parking_lot",
  "rand 0.9.1",
- "workspace-hack",
+ "workspace-hack 0.1.0",
+]
+
+[[package]]
+name = "trace"
+version = "0.1.0"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
+dependencies = [
+ "chrono",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "parking_lot",
+ "rand 0.9.1",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "trace_exporters"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "async-trait",
  "clap",
  "futures",
- "iox_time",
- "observability_deps",
+ "iox_time 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "snafu",
  "socket2",
  "thrift",
  "tokio",
- "trace",
- "workspace-hack",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
 name = "trace_http"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "bytes",
  "futures",
@@ -6944,14 +6981,14 @@ dependencies = [
  "http 0.2.12",
  "http-body 0.4.6",
  "itertools 0.13.0",
- "metric",
- "observability_deps",
+ "metric 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "parking_lot",
  "pin-project",
  "snafu",
  "tower 0.5.2",
- "trace",
- "workspace-hack",
+ "trace 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
+ "workspace-hack 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
 ]
 
 [[package]]
@@ -7033,31 +7070,30 @@ dependencies = [
 [[package]]
 name = "tracker"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
 dependencies = [
  "futures",
  "hashbrown 0.14.5",
- "iox_time",
+ "iox_time 0.1.0",
  "lock_api",
- "metric",
- "observability_deps",
+ "metric 0.1.0",
+ "observability_deps 0.1.0",
  "parking_lot",
  "pin-project",
- "sysinfo 0.35.1",
+ "sysinfo 0.30.13",
  "tokio",
  "tokio-util",
- "trace",
- "workspace-hack",
+ "trace 0.1.0",
+ "workspace-hack 0.1.0",
 ]
 
 [[package]]
 name = "trogging"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "clap",
  "logfmt",
- "observability_deps",
+ "observability_deps 0.1.0 (git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da)",
  "thiserror 2.0.12",
  "tracing-log",
  "tracing-subscriber",
@@ -7443,9 +7479,9 @@ dependencies = [
 
 [[package]]
 name = "windows"
-version = "0.61.1"
+version = "0.61.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c5ee8f3d025738cb02bad7868bbb5f8a6327501e870bf51f1b455b0a2454a419"
+checksum = "9babd3a767a4c1aef6900409f85f5d53ce2544ccdfaa86dad48c91782c6d6893"
 dependencies = [
  "windows-collections",
  "windows-core 0.61.2",
@@ -7520,9 +7556,9 @@ dependencies = [
 
 [[package]]
 name = "windows-link"
-version = "0.1.1"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "76840935b766e1b0a05c0066835fb9ec80071d4c09a16f6bd5f7e655e3c14c38"
+checksum = "5e6ad25900d524eaabdbbb96d20b4311e1e7ae1699af4fb28c17ae66c80d798a"
 
 [[package]]
 name = "windows-numerics"
@@ -7740,7 +7776,97 @@ dependencies = [
 [[package]]
 name = "workspace-hack"
 version = "0.1.0"
-source = "git+https://github.com/influxdata/influxdb3_core?rev=ad3a2b250d92f21c39ad38d60919b127ae5af1fc#ad3a2b250d92f21c39ad38d60919b127ae5af1fc"
+dependencies = [
+ "ahash",
+ "arrayvec",
+ "arrow",
+ "arrow-ipc",
+ "base64 0.22.1",
+ "bitflags 2.9.1",
+ "byteorder",
+ "bytes",
+ "cc",
+ "chrono",
+ "clap",
+ "clap_builder",
+ "crossbeam-utils",
+ "crypto-common",
+ "digest",
+ "either",
+ "fastrand",
+ "flate2",
+ "form_urlencoded",
+ "futures",
+ "futures-channel",
+ "futures-core",
+ "futures-executor",
+ "futures-io",
+ "futures-sink",
+ "futures-task",
+ "futures-util",
+ "getrandom 0.2.16",
+ "getrandom 0.3.3",
+ "hashbrown 0.14.5",
+ "httparse",
+ "hyper 0.14.32",
+ "hyper 1.6.0",
+ "hyper-util",
+ "idna",
+ "indexmap 2.9.0",
+ "itertools 0.12.1",
+ "libc",
+ "log",
+ "md-5",
+ "memchr",
+ "num-traits",
+ "object_store",
+ "percent-encoding",
+ "petgraph",
+ "phf_shared",
+ "prost 0.12.6",
+ "prost-types 0.12.6",
+ "rand 0.8.5",
+ "rand_core 0.6.4",
+ "regex",
+ "regex-automata 0.4.9",
+ "regex-syntax 0.8.5",
+ "reqwest 0.11.27",
+ "ring",
+ "rustls-pemfile 2.2.0",
+ "serde",
+ "serde_json",
+ "sha2",
+ "similar",
+ "smallvec",
+ "snafu",
+ "socket2",
+ "spin",
+ "sqlx-core",
+ "sqlx-postgres",
+ "sqlx-sqlite",
+ "syn 2.0.101",
+ "thrift",
+ "tikv-jemalloc-sys",
+ "tokio",
+ "tokio-stream",
+ "tokio-util",
+ "tower 0.5.2",
+ "tracing",
+ "tracing-core",
+ "tracing-log",
+ "tracing-subscriber",
+ "url",
+ "uuid",
+ "winapi",
+ "windows-sys 0.48.0",
+ "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
+]
+
+[[package]]
+name = "workspace-hack"
+version = "0.1.0"
+source = "git+https://github.com/mkasprzyk/influxdb3_core?rev=624db8d6dc7122e65c93445beadc5ce056ac83da#624db8d6dc7122e65c93445beadc5ce056ac83da"
 dependencies = [
  "ahash",
  "arrayvec",

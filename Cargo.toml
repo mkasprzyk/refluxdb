@@ -135,7 +135,8 @@ sha2 = "0.10.8"
 snafu = "0.8"
 snap = "1.0.0"
 sqlparser = "0.48.0"
-sysinfo = "0.30.8"
+# 0.35 required by tracker from influxdb3_core fork (Disks::refresh(bool)); 0.30 had refresh() with no args
+sysinfo = "0.35"
 tempfile = "3.14.0"
 test-log = { version = "0.2.16", features = ["trace"] }
 thiserror = "1.0"
@@ -153,38 +154,39 @@ urlencoding = "1.1"
 uuid = { version = "1", features = ["v4", "v7", "serde"] }
 num = { version = "0.4.3" }
 
-# Core.git crates we depend on
-arrow_util = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-authz = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-data_types = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-datafusion_util = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-executor = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-influxdb-line-protocol = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc", features = ["v3"]}
-influxdb_influxql_parser = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-influxdb_iox_client = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_http = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_http_util = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_query = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_query_params = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_query_influxql = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_system_tables = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-iox_time = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-metric = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-metric_exporters = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-object_store_metrics = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-observability_deps = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-panic_logging = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-parquet_file = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-schema = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc", features = ["v3"]}
-service_common = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-service_grpc_flight = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-test_helpers = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-tokio_metrics_bridge = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-trace = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-trace_exporters = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-trace_http = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-tracker = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc" }
-trogging = { git = "https://github.com/influxdata/influxdb3_core", rev = "ad3a2b250d92f21c39ad38d60919b127ae5af1fc", features = ["clap"] }
+# Core.git crates we depend on (fork with INTEGRAL: mkasprzyk/influxdb3_core @ 25c42eb)
+arrow_util = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+authz = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+data_types = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+datafusion_util = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+executor = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+influxdb-line-protocol = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da", features = ["v3"]}
+influxdb_influxql_parser = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+influxdb_iox_client = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_http = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_http_util = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_query = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_query_params = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_query_influxql = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_system_tables = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+iox_time = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+metric = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+metric_exporters = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+object_store_metrics = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+observability_deps = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+panic_logging = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+parquet_file = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+schema = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da", features = ["v3"]}
+service_common = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+service_grpc_flight = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+test_helpers = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+tokio_metrics_bridge = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+trace = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+trace_exporters = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+trace_http = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da" }
+# default-features = false: tracker uses refresh() for sysinfo 0.30 (refluxdb); core uses refresh(true) with feature sysinfo_0_35
+tracker = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da", default-features = false }
+trogging = { git = "https://github.com/mkasprzyk/influxdb3_core", rev = "624db8d6dc7122e65c93445beadc5ce056ac83da", features = ["clap"] }
 
 [workspace.lints.rust]
 missing_copy_implementations = "deny"
@@ -271,3 +273,7 @@ arrow-ord = { git = "https://github.com/influxdata/arrow-rs.git", rev = "eae176c
 arrow-flight = { git = "https://github.com/influxdata/arrow-rs.git", rev = "eae176c21b1ef915227294e8a8a201b6f266031a" }
 parquet = { git = "https://github.com/influxdata/arrow-rs.git", rev = "eae176c21b1ef915227294e8a8a201b6f266031a" }
 object_store = { git = "https://github.com/influxdata/arrow-rs.git", rev = "c946cd81fa12e6588a3be33be08e3d8e9a2770e7" }
+
+# Use local fork's tracker (with #[cfg] for sysinfo 0.30) until rev on GitHub has it
+[patch."https://github.com/mkasprzyk/influxdb3_core"]
+tracker = { path = "../influxdb3_core/tracker", default-features = false }

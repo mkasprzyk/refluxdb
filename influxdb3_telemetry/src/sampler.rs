@@ -3,7 +3,7 @@ use std::{sync::Arc, time::Duration};
 #[cfg(test)]
 use mockall::{automock, predicate::*};
 use observability_deps::tracing::debug;
-use sysinfo::{Pid, ProcessRefreshKind, System};
+use sysinfo::{Pid, ProcessRefreshKind, ProcessesToUpdate, System};
 
 use crate::Result;
 use crate::store::TelemetryStore;
@@ -33,9 +33,10 @@ impl SystemInfoProvider for SystemInfo {
     /// This method picks the memory and cpu usage for this process using the
     /// pid.
     fn refresh_metrics(&mut self, pid: Pid) {
-        self.system.refresh_pids_specifics(
-            &[pid],
-            ProcessRefreshKind::new()
+        self.system.refresh_processes_specifics(
+            ProcessesToUpdate::Some(&[pid]),
+            false,
+            ProcessRefreshKind::nothing()
                 .with_cpu()
                 .with_memory()
                 .with_disk_usage(),
