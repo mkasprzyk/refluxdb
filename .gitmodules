@@ -1,0 +1,3 @@
+[submodule "vendor/influxdb3_core"]
+	path = vendor/influxdb3_core
+	url = git@github.com:mkasprzyk/influxdb3_core.git

@@ -87,10 +87,8 @@ ARG PACKAGE=influxdb3
 ENV PACKAGE=$PACKAGE
 ENV INFLUXDB3_PLUGIN_DIR=/plugins
 
-COPY --from=build "/root/$PACKAGE" "/usr/bin/$PACKAGE"
-COPY docker/entrypoint.sh /usr/bin/entrypoint.sh
-
-RUN chmod +x /usr/bin/influxdb3 /usr/bin/entrypoint.sh
+COPY --chmod=755 --from=build "/root/$PACKAGE" "/usr/bin/$PACKAGE"
+COPY --chmod=755 docker/entrypoint.sh /usr/bin/entrypoint.sh
 
 EXPOSE 8181
 
